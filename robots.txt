@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://peikkolabs.com/sitemap.xml
+Sitemap: https://castlefolk.peikkolabs.com/sitemap.xml

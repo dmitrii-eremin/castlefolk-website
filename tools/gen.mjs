@@ -215,6 +215,8 @@ function buildContext(lang) {
       switchLabel: fmt(t.langBanner.switch, { language: l.name }),
       bannerText: fmt(t.langBanner.text, { language: l.name }),
     })),
+    /** The studio site (peikkolabs.com) has the same /<code>/ paths for the same languages. */
+    studioUrl: `https://peikkolabs.com/${isDefault(lang) ? "" : `${lang.code}/`}`,
     hreflang: langs.map((l) => ({ code: l.code, url: urlFor(l) })),
     xDefault: site.origin + "/",
     links,

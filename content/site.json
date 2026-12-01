@@ -1,6 +1,6 @@
 {
   "_comment": "Language-independent configuration. Translated copy lives in content/<lang>.json. Any link with an empty url is omitted from the generated pages, along with any section left with nothing to show. Fill these in and re-run: node tools/gen.mjs  NOTE: steamUrl is a placeholder pointing back at this site until the real Steam store page exists - replace it with the store.steampowered.com/app/... URL.",
-  "origin": "https://peikkolabs.com",
+  "origin": "https://castlefolk.peikkolabs.com",
   "defaultLang": "en",
   "languages": [
     {

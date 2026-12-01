@@ -1007,6 +1007,8 @@ a {
 }
 .footer__studio {
   display: flex;
+  text-decoration: none;
+  color: inherit;
   align-items: center;
   gap: 0.85rem;
 }

@@ -4,12 +4,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A static website for Peikko Labs, served by GitHub Pages from the repository root of the
-default branch. [CNAME](CNAME) points it at the custom domain `peikkolabs.com`.
+The **Castlefolk** game site, served by GitHub Pages from the repository root of the
+default branch. [CNAME](CNAME) points it at `castlefolk.peikkolabs.com`.
 
-The root of the site is the **Castlefolk** landing page — a ten-language marketing page
-whose primary conversion is a Steam wishlist. Peikko Labs is the studio credit in the
-footer, not a separate landing page.
+It is a ten-language marketing page whose primary conversion is a Steam wishlist. The
+studio's own site (`peikkolabs.com`) lives in a separate repository, `peikko-labs-website`;
+the footer's "Made by Peikko Labs" block links to the studio page in the same language
+(the studio site has the same ten languages and `/<code>/` paths).
 
 Deployment is `git push` to `main`; GitHub Pages publishes the tree verbatim. There is no
 CI build, no package manager and no test suite. Preview locally with any static server:
@@ -85,12 +86,9 @@ the form `Page | Peikko Labs`, content wrapped in `<main>`. Keep the site buildl
 framework or bundler unless the user asks.
 
 **Links between pages are relative** (`ru/`, `../static/site.css`), never root-absolute, so
-the site works both at `peikkolabs.com` and under a `username.github.io/repo/` path. Only
+the site works both at `castlefolk.peikkolabs.com` and under a `username.github.io/repo/` path. Only
 canonical URLs, `hreflang` and Open Graph tags use the absolute origin, which comes from
 `site.json`.
-
-`castlefolk/index.html` is a redirect stub kept so older links to the former product page
-still resolve to the root.
 
 ## Before committing a change to the page
 
